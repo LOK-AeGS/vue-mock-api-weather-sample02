@@ -1,0 +1,24 @@
+{
+  "name": "vue-mock-api-weather-sample",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "node server.js",
+    "dev:all": "concurrently --kill-others-on-fail --names VUE,API --prefix-colors cyan,magenta \"npm run dev\" \"npm run api\"",
+    "build": "vite build",
+    "build:pages": "vite build --mode pages",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.19.0",
+    "dotenv": "^17.3.1",
+    "vue": "^3.5.40"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "concurrently": "^10.0.4",
+    "vite": "^8.2.0"
+  }
+}
